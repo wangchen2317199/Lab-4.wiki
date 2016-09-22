@@ -10,4 +10,5 @@ None.
 # Brief description about your implement:
 A login system on the Android application, and when you login the system, it will show the weather on your location.
 
-# Screen shot:https://github.com/wangchen2317199/Lab4/tree/master/Screenshots 
+# Screen shot:
+https://github.com/wangchen2317199/Lab4/tree/master/Screenshots 
