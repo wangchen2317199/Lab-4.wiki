@@ -12,3 +12,6 @@ A login system on the Android application, and when you login the system, it wil
 
 # Screen shot:
 https://github.com/wangchen2317199/Lab4/tree/master/Screenshots 
+
+[LoginPage](https://github.com/wangchen2317199/Lab-4/blob/master/Screenshots/LoginPage.png)
+[WeatherPage](https://github.com/wangchen2317199/Lab-4/blob/master/Screenshots/WeatherPage.png)
